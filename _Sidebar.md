@@ -3,3 +3,15 @@
 [Using WeenieFab](https://github.com/harliq/Weenie-Fab/wiki/Using-WeenieFab)
 * [Button Menu](https://github.com/harliq/Weenie-Fab/wiki/Button-Menu)
 * [Converters](https://github.com/harliq/Weenie-Fab/wiki/Converters)
+* Tabs
+   * Integer32
+   * Integer64
+   * Boolean
+   * Float
+   * String
+   * Data ID
+   * Attribs/Skills
+   * BodyParts
+   * SpellBook
+   * CreateItems
+   * Emotes
