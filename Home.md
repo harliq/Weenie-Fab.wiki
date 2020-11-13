@@ -1,4 +1,4 @@
-### WeenieFab is a editor for AC emu weenie files.
+### WeenieFab is a editor for ACE emu weenie SQL files.
 Download the beta on the releases page.
 [WeenieFab Releases](https://github.com/harliq/Weenie-Fab/releases/)
 
