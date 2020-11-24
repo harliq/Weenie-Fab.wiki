@@ -24,6 +24,11 @@
 * Brings up the Converter window for File Conversions.
    * JSON -> SQL - This tab is where you select JSON files you wish to convert to SQL Format.
    * SQL -> JSON - This tab is where you select SQL files you wish to convert to JSON Format.
+### Loot Profiler
+![](https://github.com/harliq/Weenie-Fab/blob/master/WeenieFab/WeenieFab/files/images/LootProfiler.JPG)
+
+* Brings up the Loot Profile Death Treasure Editor
+
 ### Help
 
 ![](https://raw.githubusercontent.com/harliq/Weenie-Fab/master/WeenieFab/WeenieFab/files/images/WFHelp.JPG)
