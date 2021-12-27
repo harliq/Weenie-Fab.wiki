@@ -13,6 +13,6 @@
    * Data ID
    * Attribs/Skills
    * BodyParts
-   * SpellBook
+   * [SpellBook](https://github.com/harliq/Weenie-Fab/wiki/Spellbook)
    * CreateItems
    * Emotes
